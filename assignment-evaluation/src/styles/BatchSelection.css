@@ -1,0 +1,223 @@
+/* .batch-selection-container {
+  width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  text-align: center;
+}
+
+.batch-selection-container h2 {
+  margin-bottom: 20px;
+}
+
+.batch-selection-container form div {
+  margin-bottom: 15px;
+}
+
+.batch-selection-container label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.batch-selection-container select,
+.batch-selection-container input {
+  width: 100%;
+  padding: 8px;
+  box-sizing: border-box;
+}
+
+.batch-selection-container button {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.batch-selection-container button:hover {
+  background-color: #0056b3;
+} */
+
+
+
+
+
+
+/* 
+ .batch-selection-container {
+  max-width: 400px;
+  width: 90%;
+  margin: 50px auto;
+  padding: 20px;
+  border: 2px solid #004080; 
+  border-radius: 8px;
+  text-align: center;
+  background-color: #e6f0ff; 
+  box-shadow: 0 4px 8px rgba(0, 64, 128, 0.1);
+  color: #001a33; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.batch-selection-container h2 {
+  margin-bottom: 20px;
+  color: #003366; 
+}
+
+.batch-selection-container form div {
+  margin-bottom: 18px;
+}
+
+.batch-selection-container label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #003300; 
+}
+
+.batch-selection-container select,
+.batch-selection-container input {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 2px solid #007700; 
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.batch-selection-container select:focus,
+.batch-selection-container input:focus {
+  outline: none;
+  border-color: #004080; 
+  box-shadow: 0 0 5px #004080;
+  background-color: #f0f8ff;
+}
+
+.batch-selection-container button {
+  padding: 12px 25px;
+  background: linear-gradient(90deg, #004080 0%, #009933 100%);
+  color: #f0f0f0;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.4s ease;
+  box-shadow: 0 3px 6px rgba(0, 153, 51, 0.4);
+}
+
+.batch-selection-container button:hover {
+  background: linear-gradient(90deg, #003366 0%, #007700 100%);
+  box-shadow: 0 5px 10px rgba(0, 119, 0, 0.6);
+}
+
+@media (max-width: 480px) {
+  .batch-selection-container {
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .batch-selection-container button {
+    width: 100%;
+    padding: 12px 0;
+  }
+} */
+
+
+
+/* Full-page background with image */
+body, html {
+  height: 100%;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: url('https://images.unsplash.com/photo-1504639725590-34d0984388bd?q=80&w=774&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center fixed;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #001a33;
+}
+
+/* Container styling */
+.batch-selection-container {
+  max-width: 400px;
+  width: 90%;
+  margin: 50px auto;
+  padding: 20px;
+  border: 2px solid #004080; /* dark blue border */
+  border-radius: 8px;
+  text-align: center;
+  background-color: rgba(230, 240, 255, 0.85); /* semi-transparent light blue */
+  box-shadow: 0 4px 8px rgba(0, 64, 128, 0.2);
+  color: #001a33; /* very dark blue text */
+}
+
+/* Heading */
+.batch-selection-container h2 {
+  margin-bottom: 20px;
+  color: #003366; /* strong blue */
+}
+
+/* Form spacing */
+.batch-selection-container form div {
+  margin-bottom: 18px;
+}
+
+/* Labels */
+.batch-selection-container label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #003300; /* dark green */
+}
+
+/* Inputs and selects */
+.batch-selection-container select,
+.batch-selection-container input {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 2px solid #007700; /* medium green border */
+  border-radius: 5px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.batch-selection-container select:focus,
+.batch-selection-container input:focus {
+  outline: none;
+  border-color: #004080; /* dark blue on focus */
+  box-shadow: 0 0 5px #004080;
+  background-color: #f0f8ff; /* very light blue */
+}
+
+/* Button */
+.batch-selection-container button {
+  padding: 12px 25px;
+  background: linear-gradient(90deg, #004080 0%, #009933 100%);
+  color: #f0f0f0;
+  font-weight: 700;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.4s ease;
+  box-shadow: 0 3px 6px rgba(0, 153, 51, 0.4);
+}
+
+.batch-selection-container button:hover {
+  background: linear-gradient(90deg, #003366 0%, #007700 100%);
+  box-shadow: 0 5px 10px rgba(0, 119, 0, 0.6);
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+  .batch-selection-container {
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .batch-selection-container button {
+    width: 100%;
+    padding: 12px 0;
+  }
+}
